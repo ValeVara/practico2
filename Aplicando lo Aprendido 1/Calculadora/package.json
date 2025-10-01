@@ -1,0 +1,11 @@
+{
+  "name": "calculadora",
+  "version": "1.0.0",
+  "description": "aplicando lo aprendido 1",
+  "main": "calculadora.js",
+  "scripts": {
+    "test": "npm run dev"
+  },
+  "author": "yo",
+  "license": "ISC"
+}

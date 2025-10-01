@@ -1,0 +1,12 @@
+{
+  "name": "listadetareas",
+  "version": "1.0.0",
+  "description": "Aplicando lo Aprendido 1",
+  "main": "ListaDeTareas.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "yo",
+  "license": "ISC",
+  "type": "module"
+}
